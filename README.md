@@ -29,5 +29,23 @@ You can see the list below of what is available in this repository:
   <li>Divided differences</li>
 </ul>
 
+## Running
+
+Requires Python 3.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter lab notebooks
+```
+
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
+
+---
+
+> **About this version:** the original project was written without AI. On December 24, 2026, the repository was revitalized with the help of AI (Claude). [See the original version](https://github.com/ciriatico/Numerical-Analysis-Algorithms/tree/v1.0.0).
+>
+> What the AI did:
+> - Ran every notebook on Python 3.12, and added `requirements.txt` and running instructions. The notebooks did not change.
